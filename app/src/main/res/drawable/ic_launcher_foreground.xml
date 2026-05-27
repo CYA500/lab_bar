@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Capsule shape representing the Now Bar -->
+    <path
+        android:fillColor="#E94560"
+        android:pathData="M30,44h48a12,12 0,0 1,12 12v0a12,12 0,0 1,-12 12h-48a12,12 0,0 1,-12 -12v0a12,12 0,0 1,12 -12z" />
+
+    <!-- Play triangle inside -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,52l8,6l-8,6z" />
+
+    <!-- Notification dot indicator -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,52a3,3 0,1 1,-6 0a3,3 0,1 1,6 0z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,52a3,3 0,1 1,-6 0a3,3 0,1 1,6 0z" />
+
+</vector>

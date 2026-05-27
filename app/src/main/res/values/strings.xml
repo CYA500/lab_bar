@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Now Bar</string>
+    <string name="notification_listener_label">Dynamic Now Bar Notification Listener</string>
+    <string name="channel_name">Now Bar Overlay Service</string>
+    <string name="channel_description">Keeps the Now Bar overlay running in the foreground</string>
+    <string name="service_running">Now Bar is active</string>
+    <string name="service_description">Monitoring notifications</string>
+    <string name="permission_overlay_title">Draw Over Apps</string>
+    <string name="permission_overlay_desc">Required to display the floating Now Bar</string>
+    <string name="permission_notification_title">Notification Access</string>
+    <string name="permission_notification_desc">Required to read and display notifications</string>
+    <string name="grant">Grant</string>
+    <string name="settings">Settings</string>
+    <string name="now_bar_active">Now Bar is running</string>
+    <string name="now_bar_active_desc">You will see a floating capsule when notifications arrive</string>
+    <string name="enable_service">Enable Now Bar</string>
+    <string name="disable_service">Disable Now Bar</string>
+</resources>

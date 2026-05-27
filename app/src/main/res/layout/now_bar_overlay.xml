@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Overlay layout for the Now Bar floating window.
+    Contains the custom NowBarView with full-screen touch handling.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/overlayContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Background blur/scrim for expanded state -->
+    <View
+        android:id="@+id/backgroundScrim"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"
+        android:background="#80000000"
+        android:visibility="gone" />
+
+    <!-- Main Now Bar custom view -->
+    <com.dynamic.nowbar.ui.NowBarView
+        android:id="@+id/nowBarView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|bottom"
+        android:elevation="16dp"
+        app:cornerRadius="40dp" />
+
+</FrameLayout>

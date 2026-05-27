@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme colors -->
+    <color name="background_dark">#0D0D1A</color>
+    <color name="surface_dark">#1A1A2E</color>
+    <color name="surface_elevated">#252540</color>
+    <color name="primary">#E94560</color>
+    <color name="primary_variant">#C73E54</color>
+    <color name="secondary">#533483</color>
+    <color name="accent">#E94560</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_disabled">#66FFFFFF</color>
+
+    <!-- Now Bar glassmorphism colors -->
+    <color name="now_bar_background">#E61A1A2E</color>
+    <color name="now_bar_background_expanded">#F21A1A2E</color>
+    <color name="now_bar_glow">#40E94560</color>
+    <color name="now_bar_highlight">#1AFFFFFF</color>
+    <color name="now_bar_border">#33FFFFFF</color>
+    <color name="now_bar_scrim">#80000000</color>
+
+    <!-- Dynamic defaults -->
+    <color name="dominant_default">#1A1A2E</color>
+    <color name="vibrant_default">#E94560</color>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Now Bar dimensions -->
+    <dimen name="now_bar_compact_width">320dp</dimen>
+    <dimen name="now_bar_compact_height">72dp</dimen>
+    <dimen name="now_bar_expanded_width">380dp</dimen>
+    <dimen name="now_bar_expanded_height">200dp</dimen>
+    <dimen name="now_bar_corner_radius">60dp</dimen>
+    <dimen name="now_bar_expanded_corner_radius">32dp</dimen>
+    <dimen name="now_bar_icon_size">44dp</dimen>
+    <dimen name="now_bar_album_art_size">64dp</dimen>
+    <dimen name="now_bar_padding">16dp</dimen>
+    <dimen name="now_bar_expanded_padding">20dp</dimen>
+    <dimen name="now_bar_status_bar_margin">8dp</dimen>
+    <dimen name="lock_screen_bottom_margin">120dp</dimen>
+    <dimen name="now_bar_edge_margin">12dp</dimen>
+    <dimen name="now_bar_elevation">12dp</dimen>
+    <dimen name="now_bar_glow_radius">40dp</dimen>
+
+    <!-- Media controls -->
+    <dimen name="media_button_size">48dp</dimen>
+    <dimen name="media_play_button_size">64dp</dimen>
+    <dimen name="media_button_padding">8dp</dimen>
+    <dimen name="media_progress_height">3dp</dimen>
+</resources>
